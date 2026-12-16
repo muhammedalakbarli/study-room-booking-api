@@ -1,0 +1,22 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python bytecode and tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local SQLite database (created on first run)
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Local secrets and editor files
+.env
+.idea/
+.vscode/
+.DS_Store
