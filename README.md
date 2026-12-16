@@ -1,5 +1,7 @@
 # Study Room Booking API
 
+[![tests](https://github.com/muhammedalakbarli/study-room-booking-api/actions/workflows/tests.yml/badge.svg)](https://github.com/muhammedalakbarli/study-room-booking-api/actions/workflows/tests.yml)
+
 A REST API for booking the reading rooms of a university library, built with **FastAPI**, **Pydantic** and **SQLite** (raw SQL, no ORM).
 
 It manages one resource, **`/bookings`**. It rejects double bookings, enforces the library's opening hours and per-group time limits, keeps every student to one booking a day, and blocks students who repeatedly book a room and don't show up.
@@ -161,7 +163,7 @@ pip install -r requirements-dev.txt
 pytest
 ```
 
-60 tests cover authentication (including that a missing header gives 401, not 422), every validation rule, room clashes, back-to-back bookings, the daily limit, the no-show block, status transitions, filtering and paging, a SQL-injection attempt, deletes and 404s, data surviving a restart, and **10 parallel requests for the same slot** (exactly one succeeds). Each test runs against its own temporary database.
+60 tests cover authentication (including that a missing header gives 401, not 422), every validation rule, room clashes, back-to-back bookings, the daily limit, the no-show block, status transitions, filtering and paging, a SQL-injection attempt, deletes and 404s, data surviving a restart, and **10 parallel requests for the same slot** (exactly one succeeds). Each test runs against its own temporary database. GitHub Actions runs the suite on every push, on Linux and Windows with Python 3.10 and 3.13.
 
 ## 7. Screenshots (Swagger UI)
 
