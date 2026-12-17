@@ -3,4 +3,4 @@ uvicorn>=0.30
 aiosqlite>=0.20
 pydantic>=2.7,<3.0
 # Time-zone data for "Asia/Baku"; Windows has no system copy.
-tzdata>=2024.1
+tzdata>=2026.6
